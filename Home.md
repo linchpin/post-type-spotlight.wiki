@@ -12,4 +12,4 @@ This is an automatically generated documentation for **Post Type Spotlight**.
 
 
 ***
-> Automatically generated on 2024-01-23
+> Automatically generated on 2024-01-24
